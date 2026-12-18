@@ -1,0 +1,535 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Panchayat Library — Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b7b88a918b5509ed===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1B5E20',
+        'on-success': '#FFFFFF',
+        'success-container': '#CAE8C2',
+        'on-success-container': '#003909',
+        'warning': '#8A5300',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDFB8',
+        'on-warning-container': '#2D1600',
+        'light-primary': '#00450D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B5E20',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4B6547',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CAE8C2',
+        'light-on-secondary-container': '#1E361C',
+        'light-tertiary': '#6B1D3D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFD9E2',
+        'light-on-tertiary-container': '#3E001D',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#191D17',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E0E4DB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6FFF0',
+        'light-surface-container': '#EFF2E9',
+        'light-surface-container-high': '#E6E9E0',
+        'light-surface-container-highest': '#DCE5D6',
+        'light-on-surface': '#191D17',
+        'light-surface-variant': '#DCE5D6',
+        'light-on-surface-variant': '#41493E',
+        'light-outline': '#717A6D',
+        'light-outline-variant': '#C0C9BB',
+        'light-inverse-surface': '#191D17',
+        'light-inverse-on-surface': '#EFF2E9',
+        'light-inverse-primary': '#91D78A',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#91D78A',
+        'dark-on-primary': '#003909',
+        'dark-primary-container': '#1B5E20',
+        'dark-on-primary-container': '#C8FFBF',
+        'dark-secondary': '#B1CFAA',
+        'dark-on-secondary': '#1E361C',
+        'dark-secondary-container': '#364F33',
+        'dark-on-secondary-container': '#DBF9D2',
+        'dark-tertiary': '#FFB1C8',
+        'dark-on-tertiary': '#5D1133',
+        'dark-tertiary-container': '#883454',
+        'dark-on-tertiary-container': '#FFD9E2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#10140F',
+        'dark-on-background': '#E0E4DB',
+        'dark-surface': '#10140F',
+        'dark-surface-dim': '#10140F',
+        'dark-surface-bright': '#363A34',
+        'dark-surface-container-lowest': '#0B0F0A',
+        'dark-surface-container-low': '#191D17',
+        'dark-surface-container': '#1D211B',
+        'dark-surface-container-high': '#272B25',
+        'dark-surface-container-highest': '#323630',
+        'dark-on-surface': '#E0E4DB',
+        'dark-surface-variant': '#41493E',
+        'dark-on-surface-variant': '#C0C9BB',
+        'dark-outline': '#8A9386',
+        'dark-outline-variant': '#41493E',
+        'dark-inverse-surface': '#E0E4DB',
+        'dark-inverse-on-surface': '#2D322C',
+        'dark-inverse-primary': '#2A6B2C',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"PT Serif"', 'sans-serif'],
+        'headline': ['"PT Serif"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body min-h-screen flex flex-col">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded">
+        <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined" aria-hidden="true">local_library</span>
+        </div>
+        <div>
+          <span data-design-text-token="title-lg" class="font-headline text-title-md sm:text-title-lg text-light-on-surface block">Digital Panchayat Library</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant hidden sm:block">Gram Panchayat Knowledge Centre</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-lg">
+        <a href="#catalogue" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Latest Books</a>
+        <a href="#library-info" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Library Info</a>
+        <a href="#about" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">About Us</a>
+        <a href="#contact" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <a href="../student-portal/StudentPortal.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs sm:gap-gutter-sm px-gutter-md sm:px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded font-body text-label-lg transition-colors duration-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary shrink-0">
+          <span class="material-symbols-outlined text-title-md sm:text-title-lg" aria-hidden="true">login</span>
+          <span data-design-text-token="label-lg">Student Login</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1">
+    <!-- Hero Section -->
+    <section class="bg-light-surface-container-low border-b border-light-outline-variant py-section">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container w-fit">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">eco</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm">Open Daily · 8:00 AM – 8:00 PM · 48 Reading Seats</span>
+          </div>
+
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+            Knowledge &amp; Reading Access for Every Student in the Panchayat
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            Search our digitized catalogue, check live reading room seat availability, borrow academic textbooks, and track your book requests from anywhere in the village.
+          </p>
+
+          <!-- Search Bar -->
+          <form id="hero-search-form" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-sm flex flex-col sm:flex-row gap-gutter-sm shadow-sm max-w-2xl">
+            <div class="relative flex-1 flex items-center">
+              <span class="material-symbols-outlined absolute left-gutter-md text-light-on-surface-variant pointer-events-none" aria-hidden="true">search</span>
+              <input id="home-search-input" type="search" placeholder="Search by book title, author, ISBN, or category..." aria-label="Search books" class="w-full pl-10 pr-gutter-md py-gutter-sm bg-light-surface text-light-on-surface border-0 rounded font-body text-body-md placeholder:text-light-on-surface-variant focus:ring-2 focus:ring-light-primary">
+            </div>
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+              <span data-design-text-token="label-lg">Search Catalogue</span>
+            </button>
+          </form>
+
+          <!-- Live Quick Stats -->
+          <div class="grid grid-cols-3 gap-gutter-md max-w-lg pt-gutter-sm">
+            <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md">
+              <p class="font-headline text-headline-md text-light-primary tabular-nums" id="stat-total-books">1,420</p>
+              <p class="font-body text-label-sm text-light-on-surface-variant">Total Books</p>
+            </div>
+            <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md">
+              <p class="font-headline text-headline-md text-light-primary tabular-nums" id="stat-avail-seats">19 / 48</p>
+              <p class="font-body text-label-sm text-light-on-surface-variant">Seats Available</p>
+            </div>
+            <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md">
+              <p class="font-headline text-headline-md text-light-primary tabular-nums">312</p>
+              <p class="font-body text-label-sm text-light-on-surface-variant">Active Students</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface shadow-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4Mi3Xp3vM3BT8d4_KoZ2xJPDbLkD5d4xXXad-9ouZsU-ZYwlkMBcBmQO4LkcSMTbzWsxBrJDlJHoO-l-UQ8UX-ittX4FjcPP0xjSUtdcLV019p-5JsiDIuetx8-BgcRhUAao9yH4UaBIFTuMqIjFW4etnv2vUAm7c9TNkPyGb8Kr_3dq_8vRNiMq1-UL-zGRZ-R2SYoBCol5h0xEeG9NNfUCBjv1QMMPW2S-tmiOtbFvr5gKLGg" alt="Digital Panchayat Library sunlit reading room with bookshelves and study tables" class="w-full h-80 object-cover" data-stitch-original-src="04d8269511134d6a===../../images/library_hero.jpg">
+            <div class="p-gutter-md bg-light-surface flex items-center justify-between gap-gutter-md border-t border-light-outline-variant">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true">event_seat</span>
+                <span class="font-body text-body-md text-light-on-surface">Quiet Study Hall · Ground Floor</span>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-body text-label-sm">Open Now</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recently Added & Full Catalogue Section -->
+    <section id="catalogue" class="py-section bg-light-background">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <!-- Recently Added -->
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-sm">
+            <div>
+              <h2 class="font-headline text-headline-lg text-light-on-surface">Recently Added</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                Newly catalogued school question banks, PUC science textbooks, VTU engineering manuals, and competitive exam study guides.
+              </p>
+            </div>
+            <a href="../student-portal/StudentPortal.html" class="font-body text-label-lg text-light-primary hover:underline shrink-0">View in Student Portal →</a>
+          </div>
+          <div id="home-recent-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Populated dynamically by script -->
+          </div>
+        </div>
+
+        <!-- Full Catalogue -->
+        <div class="flex flex-col gap-gutter-lg pt-gutter-lg border-t border-light-outline-variant">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+              <div>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Latest Books in Catalogue</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  20 student-focused textbooks, study guides, and literary works across all academic levels. Sign in as a student to borrow or request a copy.
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-gutter-xs" id="home-level-filters" role="group" aria-label="Filter by academic level">
+                <button type="button" data-level="All" class="level-pill px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-sm">All Levels</button>
+                <button type="button" data-level="School (SSLC)" class="level-pill px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-body text-label-sm hover:bg-light-secondary-container">School (SSLC)</button>
+                <button type="button" data-level="PUC (11–12)" class="level-pill px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-body text-label-sm hover:bg-light-secondary-container">PUC (11–12)</button>
+                <button type="button" data-level="Undergraduate &amp; VTU" class="level-pill px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-body text-label-sm hover:bg-light-secondary-container">Undergraduate &amp; VTU</button>
+                <button type="button" data-level="Competitive &amp; General" class="level-pill px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-body text-label-sm hover:bg-light-secondary-container">Competitive &amp; General</button>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-xs" id="home-category-filters" role="group" aria-label="Filter by subject category">
+              <span class="font-body text-label-sm text-light-on-surface-variant mr-gutter-xs">Subject:</span>
+              <button type="button" data-cat="All" class="cat-pill px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-sm">All</button>
+              <button type="button" data-cat="Kannada Literature" class="cat-pill px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-body text-label-sm hover:bg-light-secondary-container">Kannada Literature</button>
+              <button type="button" data-cat="Regional Textbooks" class="cat-pill px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-body text-label-sm hover:bg-light-secondary-container">Regional Textbooks</button>
+              <button type="button" data-cat="Competitive Exams" class="cat-pill px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-body text-label-sm hover:bg-light-secondary-container">Competitive Exams</button>
+              <button type="button" data-cat="Computer Science" class="cat-pill px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-body text-label-sm hover:bg-light-secondary-container">Computer Science</button>
+              <button type="button" data-cat="Mathematics" class="cat-pill px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-body text-label-sm hover:bg-light-secondary-container">Mathematics</button>
+              <button type="button" data-cat="Science" class="cat-pill px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-body text-label-sm hover:bg-light-secondary-container">Science</button>
+            </div>
+          </div>
+
+          <div id="home-books-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Populated dynamically by script -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Library Information & Facilities -->
+    <section id="library-info" class="py-section bg-light-surface-container-low border-y border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-start">
+        <div class="flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-lg text-light-on-surface">Library Information &amp; Reading Hall</h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            Established to bridge the rural-urban academic divide, the Digital Panchayat Library provides free textbook lending, competitive exam references, and quiet study seating for school and college students.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-sm">
+            <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">schedule</span>
+              <div>
+                <h3 class="font-body text-title-md text-light-on-surface">Reading Hours</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Mon – Sat: 8:00 AM – 8:00 PM</p>
+              </div>
+            </div>
+            <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">chair_alt</span>
+              <div>
+                <h3 class="font-body text-title-md text-light-on-surface">Seat Capacity</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">48 Desks · 2,400 sq. ft. Hall</p>
+              </div>
+            </div>
+            <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">menu_book</span>
+              <div>
+                <h3 class="font-body text-title-md text-light-on-surface">Borrowing Limit</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Up to 3 books for 14 days</p>
+              </div>
+            </div>
+            <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">notifications_active</span>
+              <div>
+                <h3 class="font-body text-title-md text-light-on-surface">Instant Alerts</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Due-date &amp; book arrival notices</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="about" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-light-on-surface">About the Gollahalli Digital Panchayat Initiative</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Housed at the Grama Panchayati Gollahalli office on Isha Road in Gollahalli, Chikkaballapura, Karnataka, our Panchayat library has been digitized so students no longer need to travel just to check whether a textbook is on the shelf or if a reading seat is free.
+          </p>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Registered students can browse the full catalogue, request out-of-stock titles, and track return dates from their personal dashboard, while the Gollahalli Panchayat librarian manages inventory, seat check-ins, and reports in real time (LGD Panchayat Code: 218832).
+          </p>
+          <div class="pt-gutter-sm flex flex-wrap gap-gutter-md">
+            <a href="../student-portal/StudentPortal.html" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span>Open Student Portal</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-section bg-light-background">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">location_on</span>
+          <h3 class="font-body text-title-md text-light-on-surface">Library Address</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant">Grama Panchayati Gollahalli, Isha Road, Gollahalli, Chikkaballapura, Karnataka – 562101 (Plus Code: GP4M+8M4 · LGD Code: 218832)</p>
+        </div>
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">call</span>
+          <h3 class="font-body text-title-md text-light-on-surface">Helpdesk &amp; Librarian</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant tabular-nums text-balance">+91 81552 66155 · librarian@panchayatlibrary.gov.in</p>
+        </div>
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">shield_person</span>
+          <h3 class="font-body text-title-md text-light-on-surface">Staff &amp; Librarian Access</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant mb-gutter-sm">Authorized Panchayat librarians only.</p>
+          <a href="../admin-portal/AdminPortal.html" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline w-fit">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+            <span>Admin Login Entry</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-light-primary-container text-light-on-primary-container py-gutter-lg">
+    <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+      <p class="font-body text-body-md">© 2026 Digital Panchayat Library Management System. All rights reserved.</p>
+      <div class="flex items-center gap-gutter-lg">
+        <a href="../student-portal/StudentPortal.html" class="font-body text-label-lg hover:underline">Student Portal</a>
+        <a href="../admin-portal/AdminPortal.html" class="font-body text-label-lg hover:underline">Librarian Portal</a>
+      </div>
+    </div>
+  </footer>
+
+  <script data-stitch-original-script="367e3808bd5e8af5===../../images/book_cover_kuvempu_malnadu.jpg|||c3d4ad86e3231d5a===../../images/book_cover_samanya_kannada.jpg|||cddfee936fe0f78e===../../images/book_cover_sslc_math_sci.jpg|||5d61212e5e341b50===../../images/book_cover_puc_biology.jpg|||ebdd212d3286ea60===../../images/book_cover_puc_chemistry.jpg|||774da097a32d5523===../../images/book_cover_indian_polity.jpg|||ed3a298349191baa===../../images/book_cover_kcet_neet_guide.jpg|||4391c7931bfb9b55===../../images/book_cover_vtu_diploma.jpg|||49735541b1f76631===../../images/book_cover_aptitude_guide.jpg|||f01d9afe11e9eba8===../../images/book_cover_linear_algebra.jpg|||958811357b557813===../../images/book_cover_os_concepts.jpg|||46934444abd51d79===../../images/book_cover_vachana_sahitya.jpg|||3def889be207969c===../../images/book_cover_kannada_poetry.jpg|||bd96f4dee74a8771===../../images/book_cover_karnataka_heritage.jpg|||7dbc412bcccc4300===../../images/book_cover_mother_teresa_bio.jpg|||2249ccdefb07d394===../../images/book_cover_wings_of_fire.jpg|||63d5daa8328f0158===../../images/book_cover_algorithms.jpg|||9465db0e491a126e===../../images/book_cover_eng_math.jpg|||27459dd4802655d6===../../images/book_cover_physics.jpg|||13379970218467b7===../../images/book_cover_clean_code.jpg">
+    (function () {
+      const DEFAULT_BOOKS = [
+        { id: 'BK-1001', isbn: '9788172861234', isRecent: true, level: 'Competitive & General', materialType: 'Literary Classic', title: 'Malegalalli Madumagalu', author: 'Kuvempu (Jnanpith Laureate)', publisher: 'Udayaravi Prakashana', year: 2026, category: 'Kannada Literature', price: 390, total: 5, available: 3, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrDj9b2vzzg2F1fOQDwUXpYfD1sEDfjL3hYMdiLFhq4mPudAYigb6NtghuHwSx_Gy-GWYJcnIrxigNrF8NwZvPs72IYos_L_4hJdADvtXDJmmsBvgIlSGo37G4fvB-xSmty6hEkzp4qb5t4UM1x22a446aJAXjYsEiMN1eiqtmVJYYSgt74JpeOUZ3NjBgbIm4RQhJQCSccnJQkJjRXKqa38kE5jq5uVqpHaanvsnpM1JUWSiwpJDtYtQzZTFFhivz7Okw9Phw' },
+        { id: 'BK-1002', isbn: '9789355329011', isRecent: true, level: 'Competitive & General', materialType: 'Study Guide', title: 'Samanya Kannada (Competitive Exams)', author: 'Dr. K.M. Nanjundappa', publisher: 'Sapna Book House', year: 2026, category: 'Competitive Exams', price: 380, total: 6, available: 4, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrBRN7sJDMT_Gjk1criVRGQK9YXzi6YRcVth92MsJqJCNj-_AN2dNOtluaUgS4JVn0i762YYxlX9w6EUVS6ZwxHpIv9KIcJhJWk-eRIQn2zm2G7Ck5uFdU5EojijJHIzPyhXAtieNoas2pYAPlIKOvB0_nspe4y--dmk20h_mJz72pECSjtitneZ5HVEztsmlR4QBIYFniLgy41Y7rrZoHc1qz8wyBwUYmIT38gOGknL1vGvzBQeTS13TsG8dES7au4crxEy' },
+        { id: 'BK-1013', isbn: '9788195100112', isRecent: true, level: 'School (SSLC)', materialType: 'Question Bank', title: 'SSLC Mathematics & Science Question Bank', author: 'KTBS Academic Panel', publisher: 'Karnataka Textbook Society', year: 2026, category: 'Regional Textbooks', price: 290, total: 8, available: 6, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrCI3SJvwl1xbLQ0NTtjem-f7I6TixRa0N7UbN2d5tnm6U7oc8J3b5QqXyvAzk-VkKVwZYGrtEKbIt4etBBvzO3XFRU3s57_yrijNPM6hU7FAH7Z7xE8aohpEumXrhx4jbMm61sGoiSTn1iyFQPGtzpHvmtHNIeySBRlizNyXK1-S_SXH-aLrReJKlRx1sSsN50XicEDMHq27fvzXJzMwD0K6ox1mDTT819JFkTwcY3qctSL7m35PYUNIsc7XJ7cAMkPvGk' },
+        { id: 'BK-1014', isbn: '9788195100228', isRecent: true, level: 'PUC (11–12)', materialType: 'Textbook', title: 'II PUC Biology Textbook & Lab Manual', author: 'Dr. R. Subramanian & NCERT', publisher: 'PU Education Board', year: 2026, category: 'Science', price: 410, total: 6, available: 4, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrA8jiOEwakrV88f0i3ATjpwl11ZIgmJFXaW63UTzG7g9o5sUuJ-i4495EDMHRPxQHowQESCR8i8-t06SgqcPc-m7Zdf-ZVhQBraA0wUskehiV6A-pHBbGOnBcdGh-itfIxs0IhyFB3Xem0x4AOGB4V4dqeaSV9CA2wPSGpG_kyb-dsJ6JSW9s2UsgnwuhBu0jsq1nauMW9pOjgiageTQVHWYeKc13gfhd21Iikf825UVYQ9bgq4b3OGaPqrdJd81WtB' },
+        { id: 'BK-1015', isbn: '9788195100334', isRecent: true, level: 'PUC (11–12)', materialType: 'Study Guide', title: 'II PUC Chemistry & Organic Reactions', author: 'Prof. V. Narasimhan', publisher: 'Pragathi Prakashana', year: 2026, category: 'Science', price: 395, total: 5, available: 3, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrB95jE11aRReYScUsZWU-G6WHDHapHrAmS2MbF1AD11Dr-hb4rc3_P0WYMG6E69hntOQn3ncnNvhcGUdLnPbaYVrvXz0ovQCr4KPW-HgqHnT34a1X0NezTfzWV4YXAEJFgKw_UaRyEVaLeDaOOEQxqpTZ7NE1ivKYGA_U2sMWvXqNbaDz4c2d453JyzbcG-gQhkl0qOTXzkvzTX2fVtXPz-qksRzJ2TfoSSjW8E42KYv3h1BE0FiuILs6w6e2504uJ8Eg' },
+        { id: 'BK-1016', isbn: '9788195100440', isRecent: true, level: 'Competitive & General', materialType: 'Study Guide', title: 'Indian Polity & Constitution (KPSC / UPSC)', author: 'M. Laxmikanth', publisher: 'McGraw Hill Education', year: 2026, category: 'Competitive Exams', price: 690, total: 5, available: 2, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrDPawj2T7BG9mTZYEk6abYtDbSeJ3OUKGY_DTlJlKQ31FPcQP0Uu7zApNLkIVpfMDFPIl2Xg5uQ0I4_Uhg7OEDC-BQp9jZKqnxvKn0C8Yhk1Vok9FWsNISpbHuXznGs5DiO2q3PaAbt7TRnZMbndtkC-D2wtRt40eExh5JtKGc_f6V7hpwUlXRsEuHUAIZKh7rjfIEUW_0tOy8Ck0RxlhhzUZqm0obm44nLFWI-g7L_zwP5_45UMV78GX3Qnz5kWHL6zNU' },
+        { id: 'BK-1017', isbn: '9788195100556', isRecent: true, level: 'PUC (11–12)', materialType: 'Practice Guide', title: 'KCET & NEET Objective Practice Papers', author: 'Dr. K.S. Bhat & Faculty', publisher: 'Chaitanya Study Circle', year: 2026, category: 'Competitive Exams', price: 540, total: 7, available: 5, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrAWCGJDBGgGSAe6D9n-Es5_qL8WVLfHew7CQlNruYdMthUgBObSDf6NvWtSfw_ojir-1ARTrIuiGSDmfoGljfR4HoV-w_-fa4Rc95XSndl5fC6RgaDSVlMloYalHZZSqnSkqg5IeSLdrXS2Xd1bd9KrzrRV5FmsYqIDDzy9F-hjumJOsqjIebV0o_BOUEgcy47aki8Ghxe_GT4bYcHfPgOsaZ26zp5UQeuOHBcebQdmsJbq6iGE4_Uk5fgebE6H5Kf_M_KZqg' },
+        { id: 'BK-1004', isbn: '9788174099921', isRecent: true, level: 'Undergraduate & VTU', materialType: 'Textbook', title: 'Diploma Engineering Mathematics-I (VTU)', author: 'Prof. S.N. Chikkodi', publisher: 'Subhas Stores, Bengaluru', year: 2026, category: 'Regional Textbooks', price: 450, total: 4, available: 2, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrCNUOTea8RDG1nNbnYAVUh0ZOnY2Mopn8kQr-onfdjqFhRy_YaMxz467ub0LdAX7S294vGuAjjJfw4zSNF2VnsE2YPq1c8uoClvoZ6bvrES5i70TyPy1c5qZroeitpDdNng0CeUKsfe-jHlA1NV16Zboyo-MZP3xkv5t8LtU-7P9v6278aBd_Ir7MMgNtUc2HUzZ5zi3JvJWMp_q3fiaLnweiWJ-V0OSbF9GHwXa_2edEU_XipuzFo1nw50KRPGiVkQ' },
+        { id: 'BK-1018', isbn: '9788195100662', level: 'Competitive & General', materialType: 'Study Guide', title: 'Quantitative Aptitude & Logical Reasoning', author: 'Dr. R.S. Aggarwal', publisher: 'S. Chand Publishing', year: 2025, category: 'Mathematics', price: 580, total: 6, available: 4, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrAGPvm6Z2BEXbKK5VrxsTzqPvKQAmMegZ4jyypuidSr_Vg4ooBVRnvOU9N27cW2ccDYsplOUuOfkWRPA5pEpTGeEwZDxWvf93EiH-Fm75mslToXskTW0WCVBtbVY2LtzTkNUfdochA4HVTokq0EJ64ztKu5Rp4dPENEdb--qApSgQsoP84OEmtufHYjExBTKD4_2XuKGBOjkbMK5BmG6nP2mKFdtOnHhelD3GTSWqXJ7GApZPOyStQmQDKx6hK4q_n6LilS' },
+        { id: 'BK-1019', isbn: '9780321982384', level: 'Undergraduate & VTU', materialType: 'Textbook', title: 'Linear Algebra & Its Applications', author: 'David C. Lay', publisher: 'Pearson Education', year: 2024, category: 'Mathematics', price: 720, total: 4, available: 3, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrBH4pTwd28vBsojDaAzZvLuN42NMmXZkPfZqPQ3UTR3lYU5BbQjN8y07c7YlGTqHJrTRhM1TXQ_YP_p1Jgt8FB-_S-17V7ZtkEz6ZiBJGiD7-dbVUkMA_rDXxj7TKOddc73USAQ5qMO8Dmtmpe_6V67AdXyV67XI_Gk6vRtaifPjJIw1cjKeOf9gWWvZmTHmlkBAxT2FWH7GrsmiphuSJv-7eZY7fzWfyQIpeI2-2C1nRLla_KtCWi5AlTUUiG97f4EBjAi' },
+        { id: 'BK-1020', isbn: '9781119800361', level: 'Undergraduate & VTU', materialType: 'Textbook', title: 'Operating System Concepts', author: 'Abraham Silberschatz', publisher: 'Wiley India', year: 2024, category: 'Computer Science', price: 790, total: 4, available: 2, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrAMWjg9BicNEy2WcwKC5SnQZqGx9HNjSH8donxcwYj5wGKirx3hhhdSq_iO-3alSrNaLcd6Fkf4HJs0Gk4AzSAk0gdiTtroqKvEaEfdEXlYHvWP0BcMtRgMryQatdOCKSVds31D6D_G46CnG8_MbStHJ2eOZ5g95ItZm4pTAOLpG612MB96ZBV-UbSvj5RuuzxF3sn_cq-RB7KVPgkM6NsHXAjy6WE9MCXPGvM0JleCJ-wqvWHwJU92DfRiuiW-LzAY' },
+        { id: 'BK-1003', isbn: '9788194528815', level: 'School (SSLC)', materialType: 'Reference', title: 'Vachana Sahitya Sangraha', author: 'Dr. M.M. Kalburgi & Scholars', publisher: 'Kannada Sahitya Parishat', year: 2025, category: 'Kannada Literature', price: 320, total: 5, available: 3, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrCO-C2ngY-hrJ7DcmCAO5H2S5HlHvMvD3baLEwhArvYQBEVR5FyuhPzJzc4IiMzYdevfeFqe0lz143Z_cgu8VKjR1lAGBYl_lV_p53mix80HGLrhOj_0fg1BdGCQNC1QZiVnr2jgHC5eRzsk9h8GZJVpHkMzsRCITheRzJYvR9nJlfd29uzCKupFgn518NRGFiQs5li8gMloLhyrL7mwF3DcjSt-ouFdMrTu5t57QllzWRvsr3wtDQFfNsrnZuHTfmukTiD5Q' },
+        { id: 'BK-1005', isbn: '9788172867788', level: 'PUC (11–12)', materialType: 'Literary Classic', title: 'Sri Ramayana Darshanam', author: 'Kuvempu (Rashtrakavi)', publisher: 'Udayaravi Prakashana', year: 2024, category: 'Kannada Literature', price: 460, total: 4, available: 2, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrA8T1y3Mep0dleo5qMWQtNb90kw-X7-AYjAuufASt_7RTOY8h50UZOY9ld-uIW8alSthPw7gtuGRg78plgEeX3E5DOQi6UhCM-yMV7RLtzX0hB3lIQT14Ay9PCyla4OvhCxyz2bbyey5VxxIqC2ymIZa19jx-91BnbS4FNteNSr6wBlB-B2HADn-EYKihAYda-e21Q1IcCH-k7_chLaqQ5p3IeC4s7RhzzyqzCvLePwf71pLkxPcb47IzsYeFMNLMq4ZKon' },
+        { id: 'BK-1006', isbn: '9788194521120', level: 'School (SSLC)', materialType: 'Reference', title: 'Karnataka History & Culture', author: 'Dr. Suryanath Kamath', publisher: 'Jupiter Books', year: 2025, category: 'Regional Textbooks', price: 480, total: 6, available: 4, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrDftcrWrLI3gGWbKCH2ysfRL0-PlapLl8BBVqVFRjXOrVsLEKTUclO_GMb9IXMzEuZMclSdofQpiybRK9Lri_eirgTSVLqJ_ZDTq6HTEfzYsNMy6-w1V0oYsx_cHICdMIwunfWzLBlUPf__vVTyaAdL-dE3aqMQ_KQN721YqjiehCNYMFU8OyWOdnemGneDZ_GslG8-b5VKcGkwDs_HD1Wfj-nBNxDAUo8u1XSPaTDPkz6ojBG8PGxmfxe7jL1q1clvQbTG6JdBIg' },
+        { id: 'BK-1007', isbn: '9788172869900', level: 'School (SSLC)', materialType: 'Biography', title: 'Mother Teresa: Jeevana Charitre', author: 'Dr. H.S. Venkateshamurthy', publisher: 'Navakarnataka Publications', year: 2025, category: 'Kannada Literature', price: 240, total: 5, available: 4, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrDU0s2tTlFaI9V1eBfRdnv1rfPWzBBL_GfzUIUmcZc6mVYWGr8j3r1NUTe8cvOkk-5wMd7DcQAXwo769t3BlChMh2ua9iwxUl40Bb4KMnsyKu3Q4x2WYJHdYnElDVnIXSwSSgKLOpVfcOr7Jjl_kuRUYNGDOSYPslFNHRgnm5IQDLiceRoKA14KTglM4hZb6s22j2I_pxUABVUiPphJcYRDX3Gss8M_QGBpyWQD-Jt_AQDeXB0VBwTHvJRelocSA6Ubjx_3sRg' },
+        { id: 'BK-1008', isbn: '9788173711466', level: 'Competitive & General', materialType: 'Study & Inspiration', title: 'Wings of Fire', author: 'A.P.J. Abdul Kalam', publisher: 'Universities Press', year: 2023, category: 'Competitive Exams', price: 325, total: 5, available: 4, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrC0QL962IhmEeMyDVqYra0lYELOSwL6xR46FuBfLimgJJI-5mE9o-8VxMf1teZqM9y7pyKNJmh2NacP38DbpOBitL80ldGB9mgou-KLY4KJ955t2Tb0qzeYEo8dQIC8y1ktC0_itDlB1UJ8ehx_-iSMnm_gAAwOEQPhk-rXZPY-mVIKkgh2DblHw3Nr9dIEo6S4oeLX8L_y8r74f4_HcVbmtXk3LAOMWRlm1LYc2ASA3T4eDBKbo-5Gu2sGjopdfUQ2JfQ' },
+        { id: 'BK-1009', isbn: '9780262033848', level: 'Undergraduate & VTU', materialType: 'Textbook', title: 'Introduction to Algorithms', author: 'Thomas H. Cormen', publisher: 'MIT Press', year: 2022, category: 'Computer Science', price: 750, total: 4, available: 2, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrBolVCHkqf81T4aBt1Cq-_NGj4VuHrsbpixi9tRhl1ocS5QnRdDxNVtsCRiUUWPOnrkwP3OIsyYhluJIUGrhn_WEmbIOQ3IcN8fP51e62UEKLLnWP3zUisM0XzRcoHza9_bfXSeeR6R_Q41kZgge0_JVB5tZAEyVG8Rd2EjjktyeHJ9nFcWk7n9eAtr18J0YaOIJOGNRj0p7o94Wv9aY51OMXHsdPo8Uge8TQPXubDBJ2VJaLr3O8FVSBO3rcLMzjQ' },
+        { id: 'BK-1010', isbn: '9788174091956', level: 'Undergraduate & VTU', materialType: 'Textbook', title: 'Higher Engineering Mathematics', author: 'B.S. Grewal', publisher: 'Khanna Publishers', year: 2021, category: 'Mathematics', price: 620, total: 6, available: 3, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrApPXy8QdY0SfyxMTkVkRKTiAyLqLCMmOibmgwIChUCYMXA6xcJ8P58xygSMk5d6admajHEFuaI-TpQWtajxQoM9R7w26i3lphffkfhBkczXxC8ucArKI3pb6A3mq3IX4ZqDMHuV5zEBsAwgdERHjsVuln9gJUu-TkXLnNGHm9Q_OKZ1xG5g0b7ovq31NZDrAqyjcUDm3Jdkm_n3jNoNvrSZEG54Gvof40En7Jg3BRsJdWW1FwPIP-D2_sMlruE' },
+        { id: 'BK-1011', isbn: '9788177091878', level: 'PUC (11–12)', materialType: 'Textbook', title: 'Concepts of Physics (Vol. 1)', author: 'H.C. Verma', publisher: 'Bharati Bhawan', year: 2020, category: 'Science', price: 480, total: 5, available: 0, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrCt-qFFdOVUeFSUZvZaYaWLKEvadCPCdaItT6yv2VCG10_e4WZOrrJegk7y9hIFPO0ay9jvNQ4WG4hyTXJ9QzvD5-LGSD-ZIwn7ZuFzjebEjUxTL263ACii14DT74ChsoCsGAzEfH5EW6oBtyHGUIV8ox3GFCVVjNaC30JezNXd8RCSvFl4IM-j3m-6TP88T0C6WCbl5anTznKaJRD1fXJsJxiB9Zs2JWl72HnwwnGOctkU_IIVcka58BJegGI' },
+        { id: 'BK-1012', isbn: '9780132350884', level: 'Undergraduate & VTU', materialType: 'Reference', title: 'Clean Code', author: 'Robert C. Martin', publisher: 'Prentice Hall', year: 2022, category: 'Computer Science', price: 680, total: 3, available: 1, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrBJam2xwLVJ7cPYjH2mnr_0QQbTlg8FwMmiqYZr85xovmASNzqQ7jYmHZTRzoC6T_I06jnF85zb0paMVWI35dZutODT6zklRD7_M_hBGZq9NFWrGZ7SMHSpT-m7z-XWlcDMaCXDHYaxHe5WZsX4WGG9wSFRWiFUislKcJqUOfJMVskoL1ID5yNYIV_apWGhSgA3rQAYtVuNOG1mnCAn0aqJkctfMT3tBJKG04G9u2nrzjLdX5nQ_KdDMNX5NKAWEB4' }
+      ];
+
+      let books = DEFAULT_BOOKS;
+      try {
+        const stored = localStorage.getItem('dpl_books_home_v4');
+        if (stored) books = JSON.parse(stored);
+      } catch (e) {}
+
+      let activeCategory = 'All';
+      let activeLevel = 'All';
+      let searchQuery = '';
+
+      const recentGrid = document.getElementById('home-recent-grid');
+      const grid = document.getElementById('home-books-grid');
+      const searchForm = document.getElementById('hero-search-form');
+      const searchInput = document.getElementById('home-search-input');
+      const filterButtons = document.querySelectorAll('.cat-pill');
+      const levelButtons = document.querySelectorAll('.level-pill');
+
+      function bookCardMarkup(book) {
+        const isAvail = book.available > 0;
+        const badgeClass = isAvail ? 'bg-success-container text-on-success-container' : 'bg-light-error-container text-light-on-error-container';
+        const badgeText = isAvail ? 'Available (' + book.available + ')' : 'Borrowed';
+        return `
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-md shadow-sm h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="relative aspect-[3/4] rounded overflow-hidden bg-light-surface-container-low border border-light-outline-variant border-l-4 border-l-light-primary shadow-sm">
+                <img src="${book.cover}" alt="${book.title} cover" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">${book.id}</span>
+                <span class="px-gutter-sm py-gutter-xs rounded-full font-body text-label-sm ${badgeClass}">${badgeText}</span>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-xs">
+                <span class="px-gutter-sm py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm">${book.level}</span>
+                <span class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface-variant font-body text-label-sm">${book.materialType}</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-light-on-surface">${book.title}</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">${book.author} · ${book.category}</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-label-lg text-light-on-surface tabular-nums">₹${book.price}</span>
+              <a href="../student-portal/StudentPortal.html" class="px-gutter-md py-gutter-xs bg-light-primary text-light-on-primary rounded font-body text-label-sm hover:bg-light-primary-container transition-colors duration-state-change">
+                ${isAvail ? 'Borrow' : 'Request'}
+              </a>
+            </footer>
+          </article>
+        `;
+      }
+
+      function renderBooks() {
+        const recentBooks = books.filter(b => b.isRecent).slice(0, 8);
+        recentGrid.innerHTML = recentBooks.map(bookCardMarkup).join('');
+
+        const q = searchQuery.trim().toLowerCase();
+        const filtered = books.filter(b => {
+          const matchCat = activeCategory === 'All' || b.category === activeCategory;
+          const matchLevel = activeLevel === 'All' || b.level === activeLevel;
+          const matchQ = !q || b.title.toLowerCase().includes(q) || b.author.toLowerCase().includes(q) || b.id.toLowerCase().includes(q) || b.category.toLowerCase().includes(q) || b.level.toLowerCase().includes(q) || b.materialType.toLowerCase().includes(q);
+          return matchCat && matchLevel && matchQ;
+        });
+
+        if (filtered.length === 0) {
+          grid.innerHTML = '<div class="col-span-full bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-xl text-center"><p class="font-body text-body-lg text-light-on-surface">No books match your search or academic level filter. Try another title, subject, or level.</p></div>';
+          return;
+        }
+
+        grid.innerHTML = filtered.map(bookCardMarkup).join('');
+      }
+
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.getAttribute('data-cat');
+          filterButtons.forEach(b => {
+            b.className = 'cat-pill px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-body text-label-sm hover:bg-light-secondary-container';
+          });
+          btn.className = 'cat-pill px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-sm';
+          renderBooks();
+        });
+      });
+
+      levelButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeLevel = btn.getAttribute('data-level');
+          levelButtons.forEach(b => {
+            b.className = 'level-pill px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-body text-label-sm hover:bg-light-secondary-container';
+          });
+          btn.className = 'level-pill px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-sm';
+          renderBooks();
+        });
+      });
+
+      searchForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        searchQuery = searchInput.value;
+        renderBooks();
+        document.getElementById('catalogue').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      searchInput.addEventListener('input', () => {
+        searchQuery = searchInput.value;
+        renderBooks();
+      });
+
+      renderBooks();
+    })();
+  </script>
+
+
+</body></html>

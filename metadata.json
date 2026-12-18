@@ -1,0 +1,6 @@
+{
+  "name": "Digital Panchayat Library",
+  "description": "Grama Panchayati Gollahalli Knowledge Centre — browse the digitized catalogue, check live reading room seat availability, borrow textbooks, and manage library circulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

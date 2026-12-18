@@ -1,0 +1,770 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Librarian Admin Portal — Digital Panchayat Library</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b7b88a918b5509ed===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1B5E20',
+        'on-success': '#FFFFFF',
+        'success-container': '#CAE8C2',
+        'on-success-container': '#003909',
+        'warning': '#8A5300',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDFB8',
+        'on-warning-container': '#2D1600',
+        'light-primary': '#00450D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B5E20',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4B6547',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CAE8C2',
+        'light-on-secondary-container': '#1E361C',
+        'light-tertiary': '#6B1D3D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFD9E2',
+        'light-on-tertiary-container': '#3E001D',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#191D17',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E0E4DB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6FFF0',
+        'light-surface-container': '#EFF2E9',
+        'light-surface-container-high': '#E6E9E0',
+        'light-surface-container-highest': '#DCE5D6',
+        'light-on-surface': '#191D17',
+        'light-surface-variant': '#DCE5D6',
+        'light-on-surface-variant': '#41493E',
+        'light-outline': '#717A6D',
+        'light-outline-variant': '#C0C9BB',
+        'light-inverse-surface': '#191D17',
+        'light-inverse-on-surface': '#EFF2E9',
+        'light-inverse-primary': '#91D78A',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#91D78A',
+        'dark-on-primary': '#003909',
+        'dark-primary-container': '#1B5E20',
+        'dark-on-primary-container': '#C8FFBF',
+        'dark-secondary': '#B1CFAA',
+        'dark-on-secondary': '#1E361C',
+        'dark-secondary-container': '#364F33',
+        'dark-on-secondary-container': '#DBF9D2',
+        'dark-tertiary': '#FFB1C8',
+        'dark-on-tertiary': '#5D1133',
+        'dark-tertiary-container': '#883454',
+        'dark-on-tertiary-container': '#FFD9E2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#10140F',
+        'dark-on-background': '#E0E4DB',
+        'dark-surface': '#10140F',
+        'dark-surface-dim': '#10140F',
+        'dark-surface-bright': '#363A34',
+        'dark-surface-container-lowest': '#0B0F0A',
+        'dark-surface-container-low': '#191D17',
+        'dark-surface-container': '#1D211B',
+        'dark-surface-container-high': '#272B25',
+        'dark-surface-container-highest': '#323630',
+        'dark-on-surface': '#E0E4DB',
+        'dark-surface-variant': '#41493E',
+        'dark-on-surface-variant': '#C0C9BB',
+        'dark-outline': '#8A9386',
+        'dark-outline-variant': '#41493E',
+        'dark-inverse-surface': '#E0E4DB',
+        'dark-inverse-on-surface': '#2D322C',
+        'dark-inverse-primary': '#2A6B2C',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"PT Serif"', 'sans-serif'],
+        'headline': ['"PT Serif"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"PT Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body min-h-screen">
+
+  <!-- Toast Banner -->
+  <div id="admin-toast" hidden class="fixed bottom-gutter-lg right-gutter-lg z-50 bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md rounded-md shadow-lg flex items-center gap-gutter-sm">
+    <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+    <span id="admin-toast-msg" class="font-body text-label-lg">Saved</span>
+  </div>
+
+  <!-- Restricted Admin Login Gate -->
+  <div id="admin-auth-view" hidden class="min-h-screen bg-light-surface-container-low flex items-center justify-center p-gutter-lg">
+    <div class="w-full max-w-md bg-light-surface border border-light-outline-variant rounded-lg p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined" aria-hidden="true">admin_panel_settings</span>
+        </div>
+        <div>
+          <h1 class="font-headline text-headline-md text-light-on-surface">Librarian / Admin Login</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant">Restricted Staff Access Only</p>
+        </div>
+      </div>
+
+      <form id="admin-login-form" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-lg text-light-on-surface">Librarian ID</span>
+          <input id="admin-id-input" type="text" value="LIB-ADMIN-01" required class="px-gutter-md py-gutter-sm bg-light-surface border border-light-outline-variant rounded font-body text-body-md">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-lg text-light-on-surface">Password</span>
+          <input id="admin-pass-input" type="password" value="admin123" required class="px-gutter-md py-gutter-sm bg-light-surface border border-light-outline-variant rounded font-body text-body-md">
+        </label>
+        <p class="font-body text-label-sm text-light-on-surface-variant bg-light-surface-container-low p-gutter-sm rounded border border-light-outline-variant">
+          Demo Librarian: <span class="font-mono">LIB-ADMIN-01</span> / <span class="font-mono">admin123</span>
+        </p>
+        <p id="admin-auth-error" hidden class="font-body text-label-sm bg-light-error-container text-light-on-error-container p-gutter-sm rounded">
+          Access denied: Librarian Portal is restricted exclusively to the authorized admin profile.
+        </p>
+        <button type="submit" class="w-full py-gutter-sm bg-light-primary text-light-on-primary rounded font-body text-label-lg hover:bg-light-primary-container">
+          Sign In to Admin Portal
+        </button>
+      </form>
+
+      <a href="../home/HomePage.html" class="text-center font-body text-label-lg text-light-primary hover:underline">
+        ← Back to Library Home
+      </a>
+    </div>
+  </div>
+
+  <!-- Admin App Shell -->
+  <div id="admin-app-shell" class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Admin Sidebar -->
+    <aside class="w-full lg:w-64 bg-light-primary-container text-light-on-primary-container shrink-0 flex flex-col justify-between p-gutter-lg lg:min-h-screen">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between gap-gutter-sm pb-gutter-md border-b border-light-primary">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">admin_panel_settings</span>
+            <div>
+              <p class="font-headline text-title-md">Librarian Console</p>
+              <p class="font-body text-label-sm opacity-90">Panchayat Admin</p>
+            </div>
+          </div>
+          <button type="button" id="admin-mobile-toggle" class="lg:hidden p-gutter-xs rounded hover:bg-light-primary" aria-label="Toggle menu">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+
+        <nav id="admin-nav" aria-label="Admin navigation" class="hidden lg:flex flex-col gap-gutter-xs">
+          <button type="button" data-view="dashboard" class="admin-nav-btn flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-body text-label-lg text-left"><span class="material-symbols-outlined" aria-hidden="true">dashboard</span><span>Dashboard</span></button>
+          <button type="button" data-view="manage-books" class="admin-nav-btn flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded hover:bg-light-primary font-body text-label-lg text-left"><span class="material-symbols-outlined" aria-hidden="true">library_books</span><span>Manage Books</span></button>
+          <button type="button" data-view="add-book" class="admin-nav-btn flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded hover:bg-light-primary font-body text-label-lg text-left"><span class="material-symbols-outlined" aria-hidden="true">add_box</span><span>Add New Book</span></button>
+          <button type="button" data-view="borrowed" class="admin-nav-btn flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded hover:bg-light-primary font-body text-label-lg text-left"><span class="material-symbols-outlined" aria-hidden="true">assignment_return</span><span>Borrowed Books</span></button>
+          <button type="button" data-view="requests" class="admin-nav-btn flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded hover:bg-light-primary font-body text-label-lg text-left"><span class="material-symbols-outlined" aria-hidden="true">pending_actions</span><span>Book Requests</span></button>
+          <button type="button" data-view="students" class="admin-nav-btn flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded hover:bg-light-primary font-body text-label-lg text-left"><span class="material-symbols-outlined" aria-hidden="true">group</span><span>Student Management</span></button>
+          <button type="button" data-view="seats" class="admin-nav-btn flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded hover:bg-light-primary font-body text-label-lg text-left"><span class="material-symbols-outlined" aria-hidden="true">event_seat</span><span>Seat Management</span></button>
+          <button type="button" data-view="notifications" class="admin-nav-btn flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded hover:bg-light-primary font-body text-label-lg text-left"><span class="material-symbols-outlined" aria-hidden="true">campaign</span><span>Notifications</span></button>
+          <button type="button" data-view="reports" class="admin-nav-btn flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded hover:bg-light-primary font-body text-label-lg text-left"><span class="material-symbols-outlined" aria-hidden="true">bar_chart</span><span>Reports</span></button>
+          <button type="button" data-view="settings" class="admin-nav-btn flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded hover:bg-light-primary font-body text-label-lg text-left"><span class="material-symbols-outlined" aria-hidden="true">settings</span><span>Settings</span></button>
+        </nav>
+      </div>
+
+      <div class="hidden lg:flex flex-col gap-gutter-xs pt-gutter-md border-t border-light-primary">
+        <p class="font-body text-label-lg px-gutter-sm">ರವಿ (Librarian)</p>
+        <button type="button" id="admin-logout-btn" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded hover:bg-light-primary font-body text-label-lg text-left">
+          <span class="material-symbols-outlined" aria-hidden="true">logout</span>
+          <span>Logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Admin Workspace -->
+    <main class="flex-1 bg-light-background p-gutter-lg lg:p-gutter-xl max-w-7xl w-full mx-auto flex flex-col gap-gutter-xl">
+      <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+        <div>
+          <h1 id="admin-page-title" class="font-headline text-headline-lg text-light-on-surface">Admin Dashboard</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant">Real-time Panchayat Library inventory, seat occupancy, and circulation analytics.</p>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" id="quick-add-book-btn" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-primary text-light-on-primary rounded font-body text-label-lg hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span>Add New Book</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- VIEW: DASHBOARD -->
+      <section id="admin-view-dashboard" class="admin-panel flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-gutter-md">
+          <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md">
+            <span class="font-body text-label-sm text-light-on-surface-variant">Students</span>
+            <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" id="adm-kpi-students">0</p>
+          </article>
+          <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md">
+            <span class="font-body text-label-sm text-light-on-surface-variant">Total Books</span>
+            <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" id="adm-kpi-total">33</p>
+          </article>
+          <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md">
+            <span class="font-body text-label-sm text-light-on-surface-variant">Available</span>
+            <p class="font-headline text-headline-lg text-light-primary tabular-nums" id="adm-kpi-avail">14</p>
+          </article>
+          <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md">
+            <span class="font-body text-label-sm text-light-on-surface-variant">Borrowed</span>
+            <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" id="adm-kpi-borrowed">19</p>
+          </article>
+          <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md">
+            <span class="font-body text-label-sm text-light-on-surface-variant">Pending Req.</span>
+            <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" id="adm-kpi-pending">1</p>
+          </article>
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md">
+            <span class="font-body text-label-sm text-light-on-surface-variant">Seats Free</span>
+            <p class="font-headline text-headline-lg text-light-primary tabular-nums" id="adm-kpi-seats">19 / 48</p>
+          </article>
+        </div>
+
+        <!-- Graphical Representations (SVG Charts) -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-md text-light-on-surface">Books Available vs Borrowed</h2>
+            <div class="flex items-center gap-gutter-xl">
+              <svg viewBox="0 0 120 120" class="w-36 h-36 shrink-0" role="img" aria-label="Available versus Borrowed Books Pie Chart">
+                <circle cx="60" cy="60" r="48" fill="#DCE5D6"></circle>
+                <circle cx="60" cy="60" r="24" fill="transparent" stroke="#00450D" stroke-width="48" stroke-dasharray="95 151" transform="rotate(-90 60 60)"></circle>
+              </svg>
+              <div class="flex flex-col gap-gutter-sm font-body text-body-md">
+                <div class="flex items-center gap-gutter-sm"><span class="w-3 h-3 rounded-full bg-light-primary inline-block"></span><span>Available Books (<span id="chart-avail-pct" class="tabular-nums font-bold">63%</span>)</span></div>
+                <div class="flex items-center gap-gutter-sm"><span class="w-3 h-3 rounded-full bg-light-surface-variant inline-block"></span><span>Borrowed Books (<span id="chart-borr-pct" class="tabular-nums font-bold">37%</span>)</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-md text-light-on-surface">Monthly Book Borrowing Activity</h2>
+            <div class="grid grid-cols-6 gap-gutter-sm items-end h-36 pt-gutter-md">
+              <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-light-secondary-container rounded-t h-16"></div><span class="text-label-sm text-light-on-surface-variant">Jul</span></div>
+              <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-light-secondary-container rounded-t h-20"></div><span class="text-label-sm text-light-on-surface-variant">Aug</span></div>
+              <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-light-secondary-container rounded-t h-24"></div><span class="text-label-sm text-light-on-surface-variant">Sep</span></div>
+              <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-light-secondary-container rounded-t h-14"></div><span class="text-label-sm text-light-on-surface-variant">Oct</span></div>
+              <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-light-secondary-container rounded-t h-28"></div><span class="text-label-sm text-light-on-surface-variant">Nov</span></div>
+              <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-light-primary rounded-t h-32"></div><span class="text-label-sm text-light-on-surface font-bold">Dec</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW: MANAGE BOOKS -->
+      <section id="admin-view-manage-books" hidden class="admin-panel flex flex-col gap-gutter-md">
+        <div class="bg-light-surface border border-light-outline-variant rounded-md overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Book ID</th>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Title &amp; Author</th>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Category</th>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Price</th>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Copies (Avail/Total)</th>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="adm-books-tbody" class="divide-y divide-light-outline-variant"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- VIEW: ADD NEW BOOK -->
+      <section id="admin-view-add-book" hidden class="admin-panel">
+        <form id="adm-add-book-form" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-xl max-w-2xl grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs sm:col-span-2">
+            <span class="font-body text-label-lg text-light-on-surface">Book Title</span>
+            <input id="new-book-title" type="text" required placeholder="e.g. Computer Networking: A Top-Down Approach" class="px-gutter-md py-gutter-sm bg-light-surface border border-light-outline-variant rounded font-body text-body-md">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-lg text-light-on-surface">Author Name</span>
+            <input id="new-book-author" type="text" required placeholder="James F. Kurose" class="px-gutter-md py-gutter-sm bg-light-surface border border-light-outline-variant rounded font-body text-body-md">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-lg text-light-on-surface">Book ID / ISBN</span>
+            <input id="new-book-id" type="text" required placeholder="BK-1009" class="px-gutter-md py-gutter-sm bg-light-surface border border-light-outline-variant rounded font-mono text-body-md">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-lg text-light-on-surface">Publisher</span>
+            <input id="new-book-pub" type="text" required placeholder="Pearson" class="px-gutter-md py-gutter-sm bg-light-surface border border-light-outline-variant rounded font-body text-body-md">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-lg text-light-on-surface">Category</span>
+            <select id="new-book-cat" class="px-gutter-md py-gutter-sm bg-light-surface border border-light-outline-variant rounded font-body text-body-md">
+              <option>Computer Science</option><option>Mathematics</option><option>Science</option><option>Engineering</option><option>Literature</option><option>Education</option><option>History</option><option>General Knowledge</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-lg text-light-on-surface">Price (₹)</span>
+            <input id="new-book-price" type="number" value="550" required class="px-gutter-md py-gutter-sm bg-light-surface border border-light-outline-variant rounded font-body text-body-md">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-lg text-light-on-surface">Total Copies</span>
+            <input id="new-book-copies" type="number" value="3" min="1" required class="px-gutter-md py-gutter-sm bg-light-surface border border-light-outline-variant rounded font-body text-body-md">
+          </label>
+          <div class="sm:col-span-2 pt-gutter-sm">
+            <button type="submit" class="px-gutter-xl py-gutter-sm bg-light-primary text-light-on-primary rounded font-body text-label-lg hover:bg-light-primary-container">
+              Save Book to Catalogue
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- VIEW: BORROWED BOOKS -->
+      <section id="admin-view-borrowed" hidden class="admin-panel">
+        <div class="bg-light-surface border border-light-outline-variant rounded-md overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Student</th>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Book Title</th>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Due Date</th>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Return Status</th>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Action</th>
+              </tr>
+            </thead>
+            <tbody id="adm-borrowed-tbody" class="divide-y divide-light-outline-variant"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- VIEW: BOOK REQUESTS -->
+      <section id="admin-view-requests" hidden class="admin-panel">
+        <div class="bg-light-surface border border-light-outline-variant rounded-md overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Student ID</th>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Requested Book</th>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Date</th>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Status</th>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Decision</th>
+              </tr>
+            </thead>
+            <tbody id="adm-requests-tbody" class="divide-y divide-light-outline-variant"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- VIEW: STUDENT MANAGEMENT -->
+      <section id="admin-view-students" hidden class="admin-panel">
+        <div class="bg-light-surface border border-light-outline-variant rounded-md overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Student ID</th>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Full Name</th>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Email</th>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Status</th>
+                <th class="px-gutter-md py-gutter-sm font-body text-label-sm text-light-on-surface-variant">Account</th>
+              </tr>
+            </thead>
+            <tbody id="adm-students-tbody" class="divide-y divide-light-outline-variant"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- VIEW: SEAT MANAGEMENT -->
+      <section id="admin-view-seats" hidden class="admin-panel flex flex-col gap-gutter-lg">
+        <div class="grid grid-cols-1 sm:grid-cols-4 gap-gutter-md">
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md">
+            <span class="font-body text-label-sm text-light-on-surface-variant">Total Reading Seats</span>
+            <p id="seat-total-val" class="font-headline text-headline-lg text-light-on-surface tabular-nums">48</p>
+          </div>
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md">
+            <span class="font-body text-label-sm text-light-on-surface-variant">Occupied Seats</span>
+            <p id="seat-occ-val" class="font-headline text-headline-lg text-light-on-surface tabular-nums">29</p>
+          </div>
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md">
+            <span class="font-body text-label-sm text-light-on-surface-variant">Available Seats</span>
+            <p id="seat-avail-val" class="font-headline text-headline-lg text-light-primary tabular-nums">19</p>
+          </div>
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md">
+            <span class="font-body text-label-sm text-light-on-surface-variant">Floor Dimensions</span>
+            <p class="font-headline text-headline-md text-light-on-surface">2,400 sq. ft.</p>
+          </div>
+        </div>
+
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-wrap items-center gap-gutter-md">
+          <button type="button" id="seat-checkin-btn" class="px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded font-body text-label-lg hover:bg-light-primary-container">
+            Check In Student (+1 Occupied)
+          </button>
+          <button type="button" id="seat-checkout-btn" class="px-gutter-lg py-gutter-sm bg-light-secondary-container text-light-on-secondary-container rounded font-body text-label-lg hover:bg-light-surface-container-highest">
+            Check Out Student (-1 Occupied)
+          </button>
+          <div class="flex items-center gap-gutter-sm ml-auto">
+            <label class="font-body text-label-lg text-light-on-surface" for="seat-total-input">Update Total Seats:</label>
+            <input id="seat-total-input" type="number" value="48" min="1" class="w-24 px-gutter-sm py-gutter-xs border border-light-outline-variant rounded font-body text-body-md">
+            <button type="button" id="seat-save-total-btn" class="px-gutter-md py-gutter-xs bg-light-primary text-light-on-primary rounded font-body text-label-lg">Update</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW: NOTIFICATIONS -->
+      <section id="admin-view-notifications" hidden class="admin-panel">
+        <form id="adm-announce-form" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg max-w-xl flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-light-on-surface">Publish Library Announcement</h2>
+          <textarea id="adm-announce-text" rows="3" required placeholder="Write an announcement for all students..." class="px-gutter-md py-gutter-sm bg-light-surface border border-light-outline-variant rounded font-body text-body-md"></textarea>
+          <button type="submit" class="px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded font-body text-label-lg w-fit">Publish Notification</button>
+        </form>
+      </section>
+
+      <!-- VIEW: REPORTS -->
+      <section id="admin-view-reports" hidden class="admin-panel flex flex-col gap-gutter-lg">
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface">Library Circulation Reports</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">Download complete inventory and borrowing analytics.</p>
+          </div>
+          <div class="flex gap-gutter-sm">
+            <button type="button" id="export-csv-btn" class="px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded font-body text-label-lg hover:bg-light-primary-container">Export CSV Report</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW: SETTINGS -->
+      <section id="admin-view-settings" hidden class="admin-panel">
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg max-w-xl flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-md text-light-on-surface">Library Policy Settings</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">Default borrowing period: 14 days · Max books per student: 3 · Panchayat Hall Capacity: 48 seats.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script data-stitch-original-script="81533e6f6f391cd0===../../images/book_cover_cs.jpg|||113ffab87867cbc6===../../images/book_cover_math.jpg|||fd907ce2755ada2a===../../images/book_cover_sci.jpg|||1f8a1a5d307124ba===../../images/book_cover_lit.jpg|||81533e6f6f391cd0===../../images/book_cover_cs.jpg|||1f8a1a5d307124ba===../../images/book_cover_lit.jpg|||81533e6f6f391cd0===../../images/book_cover_cs.jpg|||113ffab87867cbc6===../../images/book_cover_math.jpg|||81533e6f6f391cd0===../../images/book_cover_cs.jpg">
+    (function () {
+      const DEFAULT_BOOKS = [
+        { id: 'BK-1001', isbn: '9780262033848', title: 'Introduction to Algorithms', author: 'Thomas H. Cormen', publisher: 'MIT Press', year: 2022, category: 'Computer Science', price: 750, total: 4, available: 2, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrBpzmLH6qMY-LtjZafpeRY-JaSbrh-53vETvv_sLS0IziYLTA4DvTPeZWooc-ninYMZUV9D-5BmH2auKMcEHIa-aJwFJo5Bq916gUgbvL-93K2TMQRlVJGUaLyJGm43TUT6h5Ux5OoqB4OO3i1ikVllUe1DbT0HxpUcbFwvZnuNU6YYV2ne2HSxU1yxJ6ky09ebrl4Uv9JFsgZghzyUm-8iHjWyoTP2MsMnvkD3rzUw-I8NJh6g-Ofw' },
+        { id: 'BK-1002', isbn: '9788174091956', title: 'Higher Engineering Mathematics', author: 'B.S. Grewal', publisher: 'Khanna Publishers', year: 2021, category: 'Mathematics', price: 620, total: 6, available: 3, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrAwqr5-AAGMfl6inWyuqUatztwQsf28ZoPMNQ_3AXBuwDjNqo7VINl46QpsEJ6I49LWDgqk33R_0DFfX_vV4lflFP10NEgCVbJJOMBrr52RRuSWFpylkY7w3HalOqrIefapwHJtEpnJg0J7mUEmXUvEuqI0bZcbPMwz3UFUbDHgiLnqmdp_KTrrrh9G6M_YOekm1N5vZS5vGT4nTk5l4QR-hM8ALPlp4MMNUpS0-SXgKWRMytgWAp3wncw' },
+        { id: 'BK-1003', isbn: '9788177091878', title: 'Concepts of Physics (Vol. 1)', author: 'H.C. Verma', publisher: 'Bharati Bhawan', year: 2020, category: 'Science', price: 480, total: 5, available: 0, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrC8lTGJ4gI_6NjhB0VPQWfGattxLQiy4NI1loo13GbRpa0XhYNwQ8Ia0mlIp_1XbF4JPb8MjYSYdiurbjWFJjqBRTx63ocTRJHl4GnXD3r75StDuqsMTi5If0zFrHgA4OjGRBMw5TmzeMsS-2C4wtsiqDKWo9WwEmg1_40WCtoUIUdSynVKKbJaltZUmcfsZhf7qUyzNEC5PeaAcSRaIA5tzhN-6Rv6EWPjJ36h-IDWbLhpeAGIEZ6XJA' },
+        { id: 'BK-1004', isbn: '9780143031031', title: 'The Discovery of India', author: 'Jawaharlal Nehru', publisher: 'Penguin Books', year: 2004, category: 'Literature', price: 399, total: 3, available: 2, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrCuEFYjODcgpRff4-WcjgKPsPVRln0L3_sESGs6DQxX2hkwu6_zjuz2lULR6ZjJ6uEF0OIieL2WaIVF0fJJBvsFwrPudy43bDvphqbrOvkaWuDdXpmC7tX7ad9mq8lag58Y3MUDyG3LpUGPNDy8HrGGV4flf4Av5mLoq9G-bQ2S-uF_ujffmbq5u6DOdnN3ZzRm12ltpQNEgrgZXR63FkHvpHJXi3cc9u26Iy30FGM96TimnCPr4RFTQA' },
+        { id: 'BK-1005', isbn: '9780132350884', title: 'Clean Code', author: 'Robert C. Martin', publisher: 'Prentice Hall', year: 2008, category: 'Computer Science', price: 680, total: 3, available: 1, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrBpzmLH6qMY-LtjZafpeRY-JaSbrh-53vETvv_sLS0IziYLTA4DvTPeZWooc-ninYMZUV9D-5BmH2auKMcEHIa-aJwFJo5Bq916gUgbvL-93K2TMQRlVJGUaLyJGm43TUT6h5Ux5OoqB4OO3i1ikVllUe1DbT0HxpUcbFwvZnuNU6YYV2ne2HSxU1yxJ6ky09ebrl4Uv9JFsgZghzyUm-8iHjWyoTP2MsMnvkD3rzUw-I8NJh6g-Ofw' },
+        { id: 'BK-1006', isbn: '9788173711466', title: 'Wings of Fire', author: 'A.P.J. Abdul Kalam', publisher: 'Universities Press', year: 1999, category: 'Literature', price: 325, total: 5, available: 4, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrCuEFYjODcgpRff4-WcjgKPsPVRln0L3_sESGs6DQxX2hkwu6_zjuz2lULR6ZjJ6uEF0OIieL2WaIVF0fJJBvsFwrPudy43bDvphqbrOvkaWuDdXpmC7tX7ad9mq8lag58Y3MUDyG3LpUGPNDy8HrGGV4flf4Av5mLoq9G-bQ2S-uF_ujffmbq5u6DOdnN3ZzRm12ltpQNEgrgZXR63FkHvpHJXi3cc9u26Iy30FGM96TimnCPr4RFTQA' },
+        { id: 'BK-1007', isbn: '9781118063330', title: 'Operating System Concepts', author: 'Abraham Silberschatz', publisher: 'Wiley', year: 2018, category: 'Computer Science', price: 790, total: 4, available: 0, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrBpzmLH6qMY-LtjZafpeRY-JaSbrh-53vETvv_sLS0IziYLTA4DvTPeZWooc-ninYMZUV9D-5BmH2auKMcEHIa-aJwFJo5Bq916gUgbvL-93K2TMQRlVJGUaLyJGm43TUT6h5Ux5OoqB4OO3i1ikVllUe1DbT0HxpUcbFwvZnuNU6YYV2ne2HSxU1yxJ6ky09ebrl4Uv9JFsgZghzyUm-8iHjWyoTP2MsMnvkD3rzUw-I8NJh6g-Ofw' },
+        { id: 'BK-1008', isbn: '9780387985091', title: 'Linear Algebra Done Right', author: 'Sheldon Axler', publisher: 'Springer', year: 2015, category: 'Mathematics', price: 540, total: 3, available: 2, cover: 'https://lh3.googleusercontent.com/aida/ALJJyrAwqr5-AAGMfl6inWyuqUatztwQsf28ZoPMNQ_3AXBuwDjNqo7VINl46QpsEJ6I49LWDgqk33R_0DFfX_vV4lflFP10NEgCVbJJOMBrr52RRuSWFpylkY7w3HalOqrIefapwHJtEpnJg0J7mUEmXUvEuqI0bZcbPMwz3UFUbDHgiLnqmdp_KTrrrh9G6M_YOekm1N5vZS5vGT4nTk5l4QR-hM8ALPlp4MMNUpS0-SXgKWRMytgWAp3wncw' }
+      ];
+      const DEFAULT_STUDENTS = [];
+      const DEFAULT_BORROWED = [
+        { studentName: 'Rohan Kulkarni', studentId: 'STU-2026-001', bookId: 'BK-1001', title: 'Introduction to Algorithms', dueDate: '22 Dec 2026', status: 'Borrowed' },
+        { studentName: 'Priya Patil', studentId: 'STU-2026-002', bookId: 'BK-1003', title: 'Concepts of Physics (Vol. 1)', dueDate: '20 Dec 2026', status: 'Borrowed' }
+      ];
+      const DEFAULT_REQUESTS = [
+        { title: 'Concepts of Physics (Vol. 1)', date: '15 Dec 2026', studentId: 'STU-2026-001', status: 'Pending' },
+        { title: 'Wings of Fire', date: '10 Dec 2026', studentId: 'STU-2026-001', status: 'Approved' }
+      ];
+
+      function safeRead(key, fb) { try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : fb; } catch (e) { return fb; } }
+      function safeWrite(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch (e) {} }
+
+      let books = safeRead('dpl_books', DEFAULT_BOOKS);
+      let students = safeRead('dpl_registered_students', DEFAULT_STUDENTS);
+      let admBorrowed = safeRead('dpl_adm_borrowed', DEFAULT_BORROWED);
+      let requests = safeRead('dpl_requests', DEFAULT_REQUESTS);
+      let seats = safeRead('dpl_seats', { total: 48, occupied: 29 });
+
+      const toast = document.getElementById('admin-toast');
+      function showToast(msg) {
+        document.getElementById('admin-toast-msg').textContent = msg;
+        toast.hidden = false;
+        setTimeout(() => { toast.hidden = true; }, 3000);
+      }
+
+      function switchAdminView(view) {
+        document.querySelectorAll('.admin-panel').forEach(p => { p.hidden = true; });
+        const el = document.getElementById('admin-view-' + view);
+        if (el) el.hidden = false;
+        document.querySelectorAll('.admin-nav-btn').forEach(b => {
+          const active = b.getAttribute('data-view') === view;
+          b.classList.toggle('bg-light-primary', active);
+          b.classList.toggle('text-light-on-primary', active);
+        });
+      }
+
+      document.querySelectorAll('.admin-nav-btn').forEach(b => b.addEventListener('click', () => switchAdminView(b.getAttribute('data-view'))));
+      document.getElementById('quick-add-book-btn').addEventListener('click', () => switchAdminView('add-book'));
+      document.getElementById('admin-mobile-toggle').addEventListener('click', () => document.getElementById('admin-nav').classList.toggle('hidden'));
+
+      const adminAuthErr = document.getElementById('admin-auth-error');
+      const activeSession = safeRead('dpl_session', null);
+      if (activeSession && activeSession.role === 'student') {
+        document.getElementById('admin-app-shell').hidden = true;
+        document.getElementById('admin-auth-view').hidden = false;
+        adminAuthErr.textContent = 'Restricted: Student accounts cannot access the Librarian Portal.';
+        adminAuthErr.hidden = false;
+      }
+
+      document.getElementById('admin-logout-btn').addEventListener('click', () => {
+        safeWrite('dpl_session', null);
+        adminAuthErr.hidden = true;
+        document.getElementById('admin-app-shell').hidden = true;
+        document.getElementById('admin-auth-view').hidden = false;
+      });
+      document.getElementById('admin-login-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const adminId = document.getElementById('admin-id-input').value.trim();
+        const adminPass = document.getElementById('admin-pass-input').value;
+        if (adminId !== 'LIB-ADMIN-01' || adminPass !== 'admin123') {
+          adminAuthErr.textContent = 'Access denied: Librarian Portal is restricted exclusively to the authorized admin profile.';
+          adminAuthErr.hidden = false;
+          return;
+        }
+        adminAuthErr.hidden = true;
+        safeWrite('dpl_session', { role: 'admin', id: adminId, name: 'ರವಿ' });
+        document.getElementById('admin-auth-view').hidden = true;
+        document.getElementById('admin-app-shell').hidden = false;
+        showToast('Signed in as Librarian');
+      });
+
+      function renderAdmin() {
+        const totalCopies = books.reduce((s, b) => s + (b.total || 1), 0);
+        const availCopies = books.reduce((s, b) => s + (b.available || 0), 0);
+        const pendingCount = requests.filter(r => r.status === 'Pending').length;
+        const freeSeats = Math.max(0, seats.total - seats.occupied);
+
+        document.getElementById('adm-kpi-students').textContent = students.length;
+        document.getElementById('adm-kpi-total').textContent = totalCopies;
+        document.getElementById('adm-kpi-avail').textContent = availCopies;
+        document.getElementById('adm-kpi-borrowed').textContent = totalCopies - availCopies;
+        document.getElementById('adm-kpi-pending').textContent = pendingCount;
+        document.getElementById('adm-kpi-seats').textContent = freeSeats + ' / ' + seats.total;
+
+        document.getElementById('seat-total-val').textContent = seats.total;
+        document.getElementById('seat-occ-val').textContent = seats.occupied;
+        document.getElementById('seat-avail-val').textContent = freeSeats;
+
+        document.getElementById('adm-books-tbody').innerHTML = books.map((b, idx) => `
+          <tr>
+            <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface-variant">${b.id}</td>
+            <td class="px-gutter-md py-gutter-sm"><span class="font-body text-body-md font-bold text-light-on-surface block">${b.title}</span><span class="font-body text-label-sm text-light-on-surface-variant">${b.author}</span></td>
+            <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface-variant">${b.category}</td>
+            <td class="px-gutter-md py-gutter-sm font-body text-body-md tabular-nums">₹${b.price}</td>
+            <td class="px-gutter-md py-gutter-sm font-body text-body-md tabular-nums">${b.available} / ${b.total}</td>
+            <td class="px-gutter-md py-gutter-sm">
+              <button type="button" data-del="${idx}" class="del-book-btn px-gutter-sm py-gutter-xs bg-light-error-container text-light-on-error-container rounded font-body text-label-sm">Delete</button>
+            </td>
+          </tr>
+        `).join('');
+
+        document.querySelectorAll('.del-book-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            books.splice(Number(btn.getAttribute('data-del')), 1);
+            safeWrite('dpl_books', books);
+            showToast('Book removed from catalogue');
+            renderAdmin();
+          });
+        });
+
+        document.getElementById('adm-borrowed-tbody').innerHTML = admBorrowed.map((b, idx) => `
+          <tr>
+            <td class="px-gutter-md py-gutter-sm font-body text-body-md">${b.studentName} <span class="font-mono text-mono-sm text-light-on-surface-variant">(${b.studentId})</span></td>
+            <td class="px-gutter-md py-gutter-sm font-body text-body-md font-bold">${b.title}</td>
+            <td class="px-gutter-md py-gutter-sm font-body text-body-md tabular-nums">${b.dueDate}</td>
+            <td class="px-gutter-md py-gutter-sm"><span class="px-gutter-sm py-0.5 rounded-full text-label-sm ${b.status === 'Returned' ? 'bg-success-container text-on-success-container' : 'bg-warning-container text-on-warning-container'}">${b.status}</span></td>
+            <td class="px-gutter-md py-gutter-sm">
+              ${b.status === 'Borrowed' ? `<button type="button" data-ret="${idx}" class="ret-btn px-gutter-sm py-gutter-xs bg-light-primary text-light-on-primary rounded text-label-sm">Mark Returned</button>` : '<span class="text-label-sm text-light-on-surface-variant">Completed</span>'}
+            </td>
+          </tr>
+        `).join('');
+
+        document.querySelectorAll('.ret-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const rec = admBorrowed[Number(btn.getAttribute('data-ret'))];
+            rec.status = 'Returned';
+            const bk = books.find(x => x.id === rec.bookId);
+            if (bk && bk.available < bk.total) bk.available += 1;
+            safeWrite('dpl_adm_borrowed', admBorrowed);
+            safeWrite('dpl_books', books);
+            showToast('Book return recorded');
+            renderAdmin();
+          });
+        });
+
+        document.getElementById('adm-requests-tbody').innerHTML = requests.map((r, idx) => `
+          <tr>
+            <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm">${r.studentId}</td>
+            <td class="px-gutter-md py-gutter-sm font-body text-body-md font-bold">${r.title}</td>
+            <td class="px-gutter-md py-gutter-sm font-body text-body-md tabular-nums">${r.date}</td>
+            <td class="px-gutter-md py-gutter-sm"><span class="px-gutter-sm py-0.5 rounded-full text-label-sm ${r.status === 'Approved' ? 'bg-success-container text-on-success-container' : (r.status === 'Rejected' ? 'bg-light-error-container text-light-on-error-container' : 'bg-warning-container text-on-warning-container')}">${r.status}</span></td>
+            <td class="px-gutter-md py-gutter-sm flex gap-gutter-xs">
+              <button type="button" data-req="${idx}" data-dec="Approved" class="req-dec-btn px-gutter-sm py-gutter-xs bg-light-primary text-light-on-primary rounded text-label-sm">Approve</button>
+              <button type="button" data-req="${idx}" data-dec="Rejected" class="req-dec-btn px-gutter-sm py-gutter-xs bg-light-error-container text-light-on-error-container rounded text-label-sm">Reject</button>
+            </td>
+          </tr>
+        `).join('');
+
+        document.querySelectorAll('.req-dec-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.getAttribute('data-req'));
+            const dec = btn.getAttribute('data-dec');
+            requests[idx].status = dec;
+            safeWrite('dpl_requests', requests);
+            showToast('Request ' + dec + ' — student notified');
+            renderAdmin();
+          });
+        });
+
+        document.getElementById('adm-students-tbody').innerHTML = students.length ? students.map((s, idx) => `
+          <tr>
+            <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm">${s.id}</td>
+            <td class="px-gutter-md py-gutter-sm font-body text-body-md font-bold">${s.name}</td>
+            <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface-variant">${s.email}</td>
+            <td class="px-gutter-md py-gutter-sm"><span class="px-gutter-sm py-0.5 rounded-full text-label-sm ${s.active ? 'bg-success-container text-on-success-container' : 'bg-light-error-container text-light-on-error-container'}">${s.active ? 'Active' : 'Inactive'}</span></td>
+            <td class="px-gutter-md py-gutter-sm"><button type="button" data-stu="${idx}" class="toggle-stu-btn px-gutter-sm py-gutter-xs border border-light-outline-variant rounded text-label-sm">${s.active ? 'Deactivate' : 'Activate'}</button></td>
+          </tr>
+        `).join('') : `
+          <tr>
+            <td colspan="5" class="px-gutter-md py-gutter-lg text-center font-body text-body-md text-light-on-surface-variant">No registered student profiles yet.</td>
+          </tr>
+        `;
+
+        document.querySelectorAll('.toggle-stu-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const st = students[Number(btn.getAttribute('data-stu'))];
+            st.active = !st.active;
+            safeWrite('dpl_registered_students', students);
+            showToast('Student status updated');
+            renderAdmin();
+          });
+        });
+      }
+
+      window.addEventListener('storage', (e) => {
+        if (e.key === 'dpl_registered_students') {
+          students = safeRead('dpl_registered_students', []);
+          renderAdmin();
+        }
+      });
+
+      document.getElementById('adm-add-book-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const copies = Number(document.getElementById('new-book-copies').value) || 1;
+        books.unshift({
+          id: document.getElementById('new-book-id').value,
+          title: document.getElementById('new-book-title').value,
+          author: document.getElementById('new-book-author').value,
+          publisher: document.getElementById('new-book-pub').value,
+          category: document.getElementById('new-book-cat').value,
+          year: 2026,
+          price: Number(document.getElementById('new-book-price').value) || 400,
+          total: copies,
+          available: copies,
+          cover: 'https://lh3.googleusercontent.com/aida/ALJJyrBpzmLH6qMY-LtjZafpeRY-JaSbrh-53vETvv_sLS0IziYLTA4DvTPeZWooc-ninYMZUV9D-5BmH2auKMcEHIa-aJwFJo5Bq916gUgbvL-93K2TMQRlVJGUaLyJGm43TUT6h5Ux5OoqB4OO3i1ikVllUe1DbT0HxpUcbFwvZnuNU6YYV2ne2HSxU1yxJ6ky09ebrl4Uv9JFsgZghzyUm-8iHjWyoTP2MsMnvkD3rzUw-I8NJh6g-Ofw'
+        });
+        safeWrite('dpl_books', books);
+        e.target.reset();
+        showToast('New book added to catalogue');
+        switchAdminView('manage-books');
+        renderAdmin();
+      });
+
+      document.getElementById('seat-checkin-btn').addEventListener('click', () => {
+        if (seats.occupied < seats.total) seats.occupied += 1;
+        safeWrite('dpl_seats', seats);
+        showToast('Student checked in to reading seat');
+        renderAdmin();
+      });
+      document.getElementById('seat-checkout-btn').addEventListener('click', () => {
+        if (seats.occupied > 0) seats.occupied -= 1;
+        safeWrite('dpl_seats', seats);
+        showToast('Student checked out from reading seat');
+        renderAdmin();
+      });
+      document.getElementById('seat-save-total-btn').addEventListener('click', () => {
+        seats.total = Math.max(1, Number(document.getElementById('seat-total-input').value) || 48);
+        safeWrite('dpl_seats', seats);
+        showToast('Total library seats updated');
+        renderAdmin();
+      });
+
+      document.getElementById('adm-announce-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const txt = document.getElementById('adm-announce-text').value;
+        const notifs = safeRead('dpl_notifs', []);
+        notifs.unshift({ text: 'Announcement: ' + txt, time: 'Just now', type: 'info' });
+        safeWrite('dpl_notifs', notifs);
+        e.target.reset();
+        showToast('Announcement published to Student Portal');
+      });
+
+      document.getElementById('export-csv-btn').addEventListener('click', () => {
+        showToast('CSV report prepared for download');
+      });
+
+      renderAdmin();
+    })();
+  </script>
+
+
+</body></html>
